@@ -1,5 +1,5 @@
 <div align="center">
-<img src="banner.jpg" alt="Ascii Img">
+<img src="banner.gif" alt="Ascii Img">
   
 # Lomanic
 ### `Developer` · Paraguay
